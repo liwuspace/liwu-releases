@@ -40,48 +40,48 @@ Releases are signed with a Developer ID certificate and notarized by Apple. Upda
 
 ## What Liwu 2 does
 
-| Feature | What it does | Free | Pro |
-|---|---|:---:|:---:|
-| Charging targets · 20–100% | Set the level charging stops at. Below 80% needs supported low-target control; otherwise the minimum stays at 80% | ✓ | ✓ |
-| Named presets | Save your favorite targets and switch between them | ✓ | ✓ |
-| Power in the battery bar | Adapter input and battery charging or discharging power, with details on demand, including the connected adapter's name, rated power, and the voltage and current in use as macOS reports them | ✓ | ✓ |
-| Menu bar organization | Sort icons into Always Hidden, Hidden, and Visible; show or hide the Hidden group from arrows in the menu bar | ✓ | ✓ |
-| Menu bar readouts | Time remaining, power and battery temperature beside the percentage; while charging, the time to your charge limit | ✓ | ✓ |
-| Optimized Battery Charging | See when it conflicts with charging management and turn it off from Liwu | ✓ | ✓ |
-| Keep Awake · Lid Open | Keep long jobs running, with a timer and a low-battery cutoff | ✓ | ✓ |
-| Battery health history | One reading a day of maximum capacity and cycle count, charted over time, and a sleep report of what each recent sleep cost | ✓ | ✓ |
-| Notifications | A warning at a battery level you choose, for the Mac and for accessories that report their level to macOS; also when calibration ends, a plan does not run, or charging control needs attention | ✓ | ✓ |
-| Energy use by app · Now | Which apps macOS counts as using significant energy right now, in the main window and the menu bar popover; macOS's own account, in which an app counts with everything it started, from a level you choose | ✓ | ✓ |
-| Low Power Mode | macOS's Low Power Mode set from Liwu: never, always, only on battery, or only on the power adapter | ✓ | ✓ |
-| Top Up | Temporarily request 100% without losing your regular target | | ✓ |
-| Sailing · Charging range | Let the level drop 5–20 percentage points before recharging | | ✓ |
-| Heat Protection | Pause charging while the battery is hot, at a temperature you choose | | ✓ |
-| Battery calibration | A five-step cycle that returns to your regular target | | ✓ |
-| Target, Top Up & calibration plans | Schedule targets, Top Up or calibration cycles, with skip-once and catch-up | | ✓ |
-| Keep Awake · Lid Closed | Keep working with the lid closed | | ✓ |
-| Keep Awake · Turn on automatically | Turns Keep Awake on while chosen apps run, while on power, or while an external display is connected, and off when that ends | | ✓ |
-| Menu bar shortcut, hover & auto-hide | Show or hide the Hidden group with a keyboard shortcut, show it by resting the pointer on the empty part of the menu bar, and have it hide again by itself | | ✓ |
-| Energy use history · Last 12 hours | Each app's share of all energy use over the last hour and the last 12 hours, in percent, from the record macOS itself keeps | | ✓ |
-| Low Power Mode · By battery level | Liwu switches Low Power Mode on when the battery falls to a level you choose, and off again once it has charged above it; works while Liwu is running | | ✓ |
-| Bluetooth off during sleep | With the lid closed and no display connected, turns Bluetooth off while the Mac sleeps, so a Mac in a bag does not connect to your headphones; back on at wake | | ✓ |
+All features are free in the new Liwu 2 release. No account, subscription or activation is required.
 
-The table follows the [pricing table on liwu.app](https://liwu.app/#pricing) row for row.
+| Feature | What it does |
+|---|---|
+| Charging targets · 20–100% | Set the level charging stops at. Below 80% needs supported low-target control; otherwise the minimum stays at 80% |
+| Named presets | Save your favorite targets and switch between them |
+| Power in the battery bar | Adapter input and battery charging or discharging power, with details on demand, including the connected adapter's name, rated power, and the voltage and current in use as macOS reports them |
+| Menu bar organization | Sort icons into Always Hidden, Hidden, and Visible; show or hide the Hidden group from arrows in the menu bar |
+| Menu bar readouts | Time remaining, power and battery temperature beside the percentage; while charging, the time to your charge limit |
+| Optimized Battery Charging | See when it conflicts with charging management and turn it off from Liwu |
+| Keep Awake · Lid Open | Keep long jobs running, with a timer and a low-battery cutoff |
+| Battery health history | One reading a day of maximum capacity and cycle count, charted over time, and a sleep report of what each recent sleep cost |
+| Notifications | A warning at a battery level you choose, for the Mac and for accessories that report their level to macOS; also when calibration ends, a plan does not run, or charging control needs attention |
+| Energy use by app | Which apps macOS counts as using significant energy right now, in the main window and the menu bar popover; macOS's own account, in which an app counts with everything it started, from a level you choose |
+| Low Power Mode | macOS's Low Power Mode set from Liwu: never, always, only on battery, or only on the power adapter |
+| Top Up | Temporarily request 100% without losing your regular target |
+| Sailing · Charging range | Let the level drop 5–20 percentage points before recharging |
+| Heat Protection | Pause charging while the battery is hot, at a temperature you choose |
+| Battery calibration | A five-step cycle that returns to your regular target |
+| Target, Top Up & calibration plans | Schedule targets, Top Up or calibration cycles, with skip-once and catch-up |
+| Keep Awake · Lid Closed | Keep working with the lid closed |
+| Keep Awake · Automatic | Turns Keep Awake on while chosen apps run, while on power, or while an external display is connected, and off when that ends |
+| Menu bar shortcut, hover & auto-hide | Show or hide the Hidden group with a keyboard shortcut, show it by resting the pointer on the empty part of the menu bar, and have it hide again by itself |
+| Energy use history | Each app's share of all energy use over the last hour and the last 12 hours, in percent, from the record macOS itself keeps |
+| Low Power Mode by battery level | Liwu switches Low Power Mode on when the battery falls to a level you choose, and off again once it has charged above it; works while Liwu is running |
+| Bluetooth off during sleep | With the lid closed and no display connected, turns Bluetooth off while the Mac sleeps, so a Mac in a bag does not connect to your headphones; back on at wake |
 
 **Charging targets:** choose 20–100% on supported Macs. Targets below 80% require a successful capability check; if support is unavailable or uncertain, new targets remain at 80–100%. On a Mac where macOS does not give apps access to the firmware limit, Liwu sets a target below 80% as macOS's own charge limit instead; if macOS has not applied it after ten minutes on power, Liwu changes the limit to 80% and says so. Lower targets may actively discharge the battery while plugged in, and the stopping level can differ from the percentage macOS displays. Liwu checks submitted targets; macOS and the battery hardware determine the actual charging behavior. For targets below 80% or Sailing, the battery bar also shows a raw capacity estimate when it differs from the macOS percentage, with an explanation button for the difference.
 
-**Top Up (Pro):** requests 100% while keeping your regular target. Start it yourself, or let a plan start it at a set time. It ends when you turn it off or unplug, and charging returns to your regular target.
+**Top Up:** requests 100% while keeping your regular target. Start it yourself, or let a plan start it at a set time. It ends when you turn it off or unplug, and charging returns to your regular target.
 
-**Sailing (Pro):** keep your regular limit as the upper endpoint and choose a 5–20 percentage-point drop before recharging, with a lower endpoint of at least 20%. Firmware support must be confirmed first, even for limits of 80% or higher. The interval uses raw battery capacity, which can differ from the displayed percentage. Top Up temporarily suspends Sailing; calibration restores it when returning to the regular target.
+**Sailing:** keep your regular limit as the upper endpoint and choose a 5–20 percentage-point drop before recharging, with a lower endpoint of at least 20%. Firmware support must be confirmed first, even for limits of 80% or higher. The interval uses raw battery capacity, which can differ from the displayed percentage. Top Up temporarily suspends Sailing; calibration restores it when returning to the regular target.
 
-**Heat Protection (Pro):** while the battery is charging at or above a temperature you choose (35–45°C, 40°C to start with), Liwu pauses charging where it is until the battery is 3°C cooler. Afterwards your limit and Sailing range apply as before, so inside a Sailing range charging starts again only once the level falls below it. While the Mac sleeps no pause begins, and a pause in force ends once the battery has cooled, the next time macOS briefly wakes the Mac in the background. It needs the same confirmed firmware support as Sailing, does not pause a calibration, and does not cool the battery.
+**Heat Protection:** while the battery is charging at or above a temperature you choose (35–45°C, 40°C to start with), Liwu pauses charging where it is until the battery is 3°C cooler. Afterwards your limit and Sailing range apply as before, so inside a Sailing range charging starts again only once the level falls below it. While the Mac sleeps no pause begins, and a pause in force ends once the battery has cooled, the next time macOS briefly wakes the Mac in the background. It needs the same confirmed firmware support as Sailing, does not pause a calibration, and does not cool the battery.
 
 **Calibration:** charge to full, discharge to 10%, recharge, hold for one hour, and return to your regular target. Start manually or from a schedule. Calibration requires connected power, supported low-target control, and Optimized Battery Charging turned off.
 
-**Plans (Pro):** set a regular target, start Top Up, or start calibration at a time you choose: once, daily, weekly, biweekly, or monthly. A Top Up plan starts only if power is connected at that time; otherwise that run is skipped. Preview the next plan, skip it once, or disable it from the popover. Plans run while Liwu is running and the Mac is awake; a plan that was missed can catch up within 24 hours if you turn that on.
+**Plans:** set a regular target, start Top Up, or start calibration at a time you choose: once, daily, weekly, biweekly, or monthly. A Top Up plan starts only if power is connected at that time; otherwise that run is skipped. Preview the next plan, skip it once, or disable it from the popover. Plans run while Liwu is running and the Mac is awake; a plan that was missed can catch up within 24 hours if you turn that on.
 
 **Optimized Battery Charging:** keep it off while Liwu manages charging. Liwu turns it off once at first startup; if it is turned back on later in System Settings, Liwu shows a warning and lets you turn it off again.
 
-**Keep Awake:** set an auto-off timer or a low-battery threshold. Low-battery protection applies while running on battery power and also prevents starting at or below the configured threshold. Liwu explains why a session stopped; historical stop notices can be dismissed. With Pro (since 2.15.0), Keep Awake can turn itself on while apps you choose are running, while the Mac is connected to power, or while an external display is connected, and off when that ends; the popover shows what is keeping it on. If you turn it off yourself, it does not turn on by itself again until those conditions have ended. When a lid-closed session ends with the lid shut and no display connected, Liwu puts the Mac to sleep, unless another app is keeping it awake.
+**Keep Awake:** set an auto-off timer or a low-battery threshold. Low-battery protection applies while running on battery power and also prevents starting at or below the configured threshold. Liwu explains why a session stopped; historical stop notices can be dismissed. Keep Awake can turn itself on while apps you choose are running, while the Mac is connected to power, or while an external display is connected, and off when that ends; the popover shows what is keeping it on. If you turn it off yourself, it does not turn on by itself again until those conditions have ended. When a lid-closed session ends with the lid shut and no display connected, Liwu puts the Mac to sleep, unless another app is keeping it awake.
 
 Opening the menu checks lid, idle, and display sleep settings. If another process is keeping the Mac or display awake, Liwu explains which setting is affected. Choose **Check again** to refresh the status or **Reapply** to restore your settings. **Auto-recovery** is off by default. Turning it on checks immediately and restores mismatched settings. Liwu confirms each successful repair and pauses automatic repairs for a setting that keeps changing. Reapplying the lid setting can override another app’s lid preference. For idle and display sleep, Liwu can release only its own requests.
 
@@ -93,21 +93,25 @@ Opening the menu checks lid, idle, and display sleep settings. If another proces
 
 **Menu bar readouts (since 2.16.0):** beside the battery percentage, the menu bar can show the time remaining, the power and the battery temperature; choose them in General. On battery the time is macOS's own estimate, as Activity Monitor shows it ("–:––" for a minute or two after unplugging). While charging it is Liwu's estimate to your charge limit, shown with an up arrow; macOS's own time to full counts to 100%. Power is what the battery supplies on battery and what the adapter delivers on power. The temperature follows the unit chosen in System Settings.
 
-**Menu bar:** sort icons into three groups inside Liwu. Click the arrows that Liwu adds to the menu bar to show or hide the Hidden group; right-click them for Menu Bar settings. Icons in Always Hidden stay out of the menu bar until you move them to another group. Restore an icon by dragging it back to Visible. With Pro, Menu Bar settings add three more ways under "Show and Hide": a keyboard shortcut that shows or hides the Hidden group from any app, showing it when the pointer rests on the empty part of the menu bar, and hiding it again by itself after 5 seconds to 1 minute. Liwu and fixed system controls stay visible. Quitting reveals every group; another app or system restart may require regrouping. On a crowded menu bar with a display notch, macOS may not accept a move whose drop point falls behind the notch; Liwu reports that the move was not confirmed and leaves the groups unchanged.
+**Menu bar:** sort icons into three groups inside Liwu. Click the arrows that Liwu adds to the menu bar to show or hide the Hidden group; right-click them for Menu Bar settings. Icons in Always Hidden stay out of the menu bar until you move them to another group. Restore an icon by dragging it back to Visible. Menu Bar settings add three more ways under "Show and Hide": a keyboard shortcut that shows or hides the Hidden group from any app, showing it when the pointer rests on the empty part of the menu bar, and hiding it again by itself after 5 seconds to 1 minute. Liwu and fixed system controls stay visible. Quitting reveals every group; another app or system restart may require regrouping. On a crowded menu bar with a display notch, macOS may not accept a move whose drop point falls behind the notch; Liwu reports that the move was not confirmed and leaves the groups unchanged.
 
-**Energy Use:** a page in the main window lists the apps macOS itself counts as using significant energy over the last two minutes, the same account as the battery menu in Control Center, where an app counts with everything it started. There are no watts: macOS's measure has no unit, and each app shows one to three bars for the level it reaches. A menu beside the list sets the level from which an app is listed (Low, Medium as macOS uses, High), and a switch adds system processes and background items. With Pro, Last Hour and Last 12 Hours show each app's share of all energy use in the period, from the record macOS keeps. In the menu bar popover the list appears only while an app is listed; a switch in General turns it off. Liwu only reads this; it does not change how apps run.
+**Energy Use:** a page in the main window lists the apps macOS itself counts as using significant energy over the last two minutes, the same account as the battery menu in Control Center, where an app counts with everything it started. There are no watts: macOS's measure has no unit, and each app shows one to three bars for the level it reaches. A menu beside the list sets the level from which an app is listed (Low, Medium as macOS uses, High), and a switch adds system processes and background items. Last Hour and Last 12 Hours show each app's share of all energy use in the period, from the record macOS keeps. In the menu bar popover the list appears only while an app is listed; a switch in General turns it off. Liwu only reads this; it does not change how apps run.
 
-**Low Power Mode:** a row on the Energy Use page sets macOS's Low Power Mode to Never, Always, Only on Battery or Only on Power Adapter, the same choices as System Settings → Battery. With Pro, "On Battery at a Level" switches it on when the battery falls to a level from 10% to 50% and off again once it has charged above that level. The rule works while Liwu is running; when Liwu quits, Low Power Mode stays as it is.
+**Low Power Mode:** a row on the Energy Use page sets macOS's Low Power Mode to Never, Always, Only on Battery or Only on Power Adapter, the same choices as System Settings → Battery. "On Battery at a Level" switches it on when the battery falls to a level from 10% to 50% and off again once it has charged above that level. The rule works while Liwu is running; when Liwu quits, Low Power Mode stays as it is.
 
-**Bluetooth off during sleep (Pro):** when the Mac goes to sleep with the lid closed and no display connected, Liwu turns Bluetooth off, so a Mac in a bag does not connect to the headphones you are using with your phone. When you wake the Mac, Liwu turns Bluetooth back on, unless it was already off before. A Mac asleep with its lid open, or closed with an external display, is left alone. The first time you switch it on, macOS asks you to allow Liwu to use Bluetooth. It works while Liwu is running.
+**Bluetooth off during sleep:** when the Mac goes to sleep with the lid closed and no display connected, Liwu turns Bluetooth off, so a Mac in a bag does not connect to the headphones you are using with your phone. When you wake the Mac, Liwu turns Bluetooth back on, unless it was already off before. A Mac asleep with its lid open, or closed with an external display, is left alone. The first time you switch it on, macOS asks you to allow Liwu to use Bluetooth. It works while Liwu is running.
 
 Schedules and calibration require Liwu to remain running. Closing its window keeps it running; quitting ends calibration and requests release of Liwu's charging control. The helper exits once cleanup is confirmed and no new session or operation needs it. Unresolved cleanup retains its recovery state.
 
 **Homebrew removal:** `brew uninstall --cask liwu` quits Liwu and runs its controlled cleanup before removing the app, unregistering the helper and login item. Removal stops if cleanup fails. Preferences and licenses are retained. Homebrew upgrades and reinstalls run the same cleanup; re-enable **Launch at login** afterward if you use it.
 
-[Liwu Pro](https://liwu.app/#pricing) is a $1 one-time purchase with no subscription. Existing Liwu 1 Pro purchases also unlock Liwu 2 Pro.
+## Support Liwu
 
-**Why just $1?** I believe good software should be affordable for everyone. I want Pro to be an easy choice even if you only need one extra feature. Every purchase helps me keep improving Liwu.
+If Liwu makes your day a little easier, you can [leave a $1 tip on Ko-fi](https://liwu.app/support). Support is optional. Everyone gets the same features.
+
+## Earlier purchases
+
+Pro sales have ended, including for Liwu 1. Earlier versions still recognize existing licenses. [Recover a license](https://liwu.app/recover) or see the [refund policy](https://liwu.app/refund). If you see a lock on a supported Mac, check for updates.
 
 ## About this repository
 
