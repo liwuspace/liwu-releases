@@ -3,28 +3,24 @@
 </p>
 
 <h1 align="center">Liwu</h1>
-<p align="center"><b>Small tools for your MacBook, right in the menu bar.</b><br>
-Charging targets, Sailing, live power, battery health history, Keep Awake, calibration, schedules, notifications, and menu bar organization.</p>
+<p align="center"><b>MacBook charge limiter and menu bar organizer</b><br>
+Set a battery charge limit, keep your menu bar tidy by hiding rarely used icons, and see live power readings. All features are free.</p>
 
 <p align="center">
-  <img src="https://liwu.app/screenshots/v2-popovers/hero-popover-2.png" width="330" alt="Liwu 2 Battery tab with power readings, calibration progress, and Keep Awake">
-  <img src="https://liwu.app/screenshots/v2-popovers/menu-popover-zones-3.png" width="330" alt="Liwu 2 Menu Bar tab with Hidden, Visible, and Always Hidden icon groups">
+  <img src="https://liwu.app/screenshots/v2-popovers/hero-popover-2.png" width="330" alt="Liwu Battery tab with power readings, calibration progress, and Keep Awake">
+  <img src="https://liwu.app/screenshots/v2-popovers/menu-popover-zones-3.png" width="330" alt="Liwu Menu Bar tab with Hidden, Visible, and Always Hidden icon groups">
 </p>
 
-## Choose your version
+## Requirements
 
-| Version | Requirements | Download |
-|---|---|---|
-| **Liwu 2** | Apple Silicon MacBook, **macOS 26.7 or later** | [Latest release](https://github.com/liwuspace/liwu-releases/releases/latest) |
-| **Liwu 1 Legacy** | Apple Silicon MacBook, macOS 14 through versions before 26.7 | [Legacy website](https://liwu.app/legacy) · [1.0.8 installer](https://github.com/liwuspace/liwu-releases/releases/download/v1.0.8/Liwu-1.0.8.dmg) |
+Liwu requires an **Apple silicon MacBook running macOS 26.7 or later**.
+Earlier macOS versions and Intel Macs are unsupported.
 
-Liwu 1 is frozen and receives no further feature updates. Do not install it on macOS 26.7 or later.
+**macOS 27:** Liwu has not been tested on macOS 27 yet. If something does not work as expected there, please [report it](https://github.com/liwuspace/liwu-releases/issues/new?title=macOS+27%3A+&body=What+happened%3A%0A%0AWhat+I+expected%3A%0A%0A-+Mac+model+%28Apple+menu+%E2%86%92+About+This+Mac%29%3A%0A-+macOS+version%3A%0A-+Liwu+version+%28main+window+%E2%86%92+General+%E2%86%92+Version%29%3A%0A-+Area%3A+charge+limit+%2F+Sailing+%2F+calibration+%2F+Keep+Awake+%2F+menu+bar+%2F+energy+use+%2F+other%0A%0AAnything+else+worth+knowing+%28optional%29%3A%0A) or write to support@liwu.app. Details: [Compatibility](https://liwu.app/compatibility).
 
-**macOS 27:** Liwu 2 has not been tested on macOS 27 yet. If something does not work as expected there, please [report it](https://github.com/liwuspace/liwu-releases/issues/new?title=macOS+27%3A+&body=What+happened%3A%0A%0AWhat+I+expected%3A%0A%0A-+Mac+model+%28Apple+menu+%E2%86%92+About+This+Mac%29%3A%0A-+macOS+version%3A%0A-+Liwu+version+%28main+window+%E2%86%92+General+%E2%86%92+Version%29%3A%0A-+Area%3A+charge+limit+%2F+Sailing+%2F+calibration+%2F+Keep+Awake+%2F+menu+bar+%2F+energy+use+%2F+other%0A%0AAnything+else+worth+knowing+%28optional%29%3A%0A) or write to support@liwu.app. Details: [Compatibility](https://liwu.app/compatibility).
+Liwu is available in English, Simplified Chinese, German, French, Spanish, Brazilian Portuguese, Korean and Japanese. It follows your Mac's language, and you can choose one in General.
 
-Liwu 2 is available in English, Simplified Chinese, German, French, Spanish, Brazilian Portuguese, Korean and Japanese. It follows your Mac's language, and you can choose one in General.
-
-## Install Liwu 2
+## Install Liwu
 
 With Homebrew:
 
@@ -38,9 +34,9 @@ On first launch, follow the prompts to approve Liwu's background component. Char
 
 Releases are signed with a Developer ID certificate and notarized by Apple. Updates are available inside the app.
 
-## What Liwu 2 does
+## What Liwu does
 
-All features are free in the new Liwu 2 release. No account, subscription or activation is required.
+No account, subscription or activation is required.
 
 | Feature | What it does |
 |---|---|
@@ -107,11 +103,7 @@ Schedules and calibration require Liwu to remain running. Closing its window kee
 
 ## Support Liwu
 
-If Liwu makes your day a little easier, you can [leave a $1 tip on Ko-fi](https://liwu.app/support). Support is optional. Everyone gets the same features.
-
-## Earlier purchases
-
-Pro sales have ended, including for Liwu 1. Earlier versions still recognize existing licenses. [Recover a license](https://liwu.app/recover) or see the [refund policy](https://liwu.app/refund). If you see a lock on a supported Mac, check for updates.
+If Liwu makes your day a little easier, you can [leave a $1 tip on Ko-fi](https://liwu.app/support). Support is optional. The same page links to help with past purchases.
 
 ## About this repository
 
@@ -121,7 +113,6 @@ This repository distributes signed installers and hosts public issue reports. Li
 
 - [Website](https://liwu.app/?utm_source=github&utm_medium=readme)
 - [Changelog](https://liwu.app/changelog?utm_source=github&utm_medium=readme)
-- [Liwu 1 Legacy](https://liwu.app/legacy)
 - [Report an issue](https://github.com/liwuspace/liwu-releases/issues)
 
 ---
