@@ -105,7 +105,9 @@ Schedules and calibration require Liwu to remain running. Closing its window kee
 
 **Homebrew removal:** `brew uninstall --cask liwu` quits Liwu and runs its controlled cleanup before removing the app, unregistering the helper and login item. Removal stops if cleanup fails. Preferences and licenses are retained. Homebrew upgrades and reinstalls run the same cleanup; re-enable **Launch at login** afterward if you use it.
 
-[Liwu Pro](https://liwu.app/#pricing) is a $1 one-time purchase with no subscription. Your purchase supports independent development. Existing Liwu 1 Pro purchases also unlock Liwu 2 Pro.
+[Liwu Pro](https://liwu.app/#pricing) is a $1 one-time purchase with no subscription. Existing Liwu 1 Pro purchases also unlock Liwu 2 Pro.
+
+**Why just $1?** I believe good software should be affordable for everyone. I want Pro to be an easy choice even if you only need one extra feature. Every purchase helps me keep improving Liwu.
 
 ## About this repository
 
